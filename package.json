@@ -25,7 +25,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@pplancq/commitlint-config": "^4.0.12",
-    "@pplancq/prettier-config": "^5.0.4",
+    "@pplancq/prettier-config": "^5.0.5",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
     "prettier": "^3.10.1"
