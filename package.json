@@ -23,12 +23,12 @@
   },
   "homepage": "https://github.com/pplancq/renovate-config#readme",
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@pplancq/commitlint-config": "^4.0.12",
-    "@pplancq/prettier-config": "^5.0.5",
+    "@commitlint/cli": "^21.3.0",
+    "@pplancq/commitlint-config": "^4.0.13",
+    "@pplancq/prettier-config": "^5.0.6",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "prettier": "@pplancq/prettier-config",
   "commitlint": {
