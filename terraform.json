@@ -18,6 +18,13 @@
       "addLabels": ["tech/devops"]
     },
     {
+      "matchManagers": ["terraform", "mise"],
+      "matchPackageNames": ["hashicorp/terraform", "terraform"],
+      "groupName": "Terraform version",
+      "groupSlug": "terraform-version",
+      "addLabels": ["tech/devops"]
+    },
+    {
       "matchManagers": ["pre-commit"],
       "groupName": "pre-commit hooks",
       "addLabels": ["tech/devops"]

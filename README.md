@@ -28,7 +28,7 @@ The main configuration is defined in `default.json` and includes:
 - **terraform**:
   - versioning strategy "bump".
   - providers and modules are grouped in a "Terraform providers" PR.
-  - Terraform core version updates are grouped in a "Terraform version" PR.
+  - Terraform core version updates from `.tf` constraints and `mise.toml` are grouped in a "Terraform version" PR.
   - pre-commit hooks are grouped in a "pre-commit hooks" PR.
   - label `tech/devops`.
 - **github-action**: actions are pinned by digest (`pinDigests: true`), label `tech/devops`.
